@@ -2,7 +2,7 @@
 
 **## N° 2 Diagrama de Espina de Pescado ##**
 
-
+![](file:///C:/Users/user/Downloads/punto%201.png)
 
 **## N° 3 Declaración de la Situación del Problema ##**
 

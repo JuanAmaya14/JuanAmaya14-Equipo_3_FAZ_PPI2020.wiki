@@ -6,7 +6,7 @@
 
 **## N° 3 Declaración de la Situación del Problema ##**
 
-En la ciudad de Medellín en el departamento de Antioquia, los barrios ubicados en suelos sensibles se ven afectados por temblores y terremotos. Se debe a que hay casas con materiales de mala calidad y sin sismo resistencia. Esto ocasiona que pueda haber derrumbes, se pierdan viviendas y vidas humanas, y ante esta situación desarrollaremos una App y un dispositivo que permita que las personas que se den cuenta en qué momento se presenta un temblor o terremoto.
+En la ciudad de Medellín en el departamento de Antioquia, los barrios ubicados en suelos sensibles se verian afectados por temblores y terremotos. Se debe a que hay casas con materiales de mala calidad y sin sismo resistencia. Esto ocasiona que pueda haber derrumbes, se pierdan viviendas y vidas humanas, y ante esta situación desarrollaremos una App y un dispositivo que permita que las personas que se den cuenta en qué momento se presenta un temblor o terremoto.
 
 **##N° 4 Identificación de los interesados##**
 
@@ -17,4 +17,4 @@ En la ciudad de Medellín en el departamento de Antioquia, los barrios ubicados 
 
 **##N° 5 Visión del Producto##**
 
-Es un Proyecto para personas que vivan en suelos sensibles que tienen casas sin sismo resistencia. Se llama Earthquake Warning y es una aplicación móvil que permite a las personas saber en qué momento se presenta un temblor o terremoto, esto por medio de notificación o alarma, a diferencia de otros aplicativos tenemos un dispositivo o aparato fijo que detecta terremotos o temblores en la zona donde este ubicado, esto conectado por wifi al aplicativo, nuestro producto es sencillo y permite saber cuándo se presenta un terremoto en tiempo real.
+Es un Proyecto para personas que vivan en suelos sensibles que tienen casas sin sismo resistencia. Se llama Earthquake Warning y es una aplicación móvil que permite a las personas saber en qué momento se presenta un temblor o terremoto, esto por medio de notificación o alarma, a diferencia de otros aplicativos tenemos un dispositivo fijo que detecta terremotos o temblores en la zona donde este ubicado, esto conectado por wifi al aplicativo, nuestro producto es sencillo y permite saber cuándo se presenta un terremoto en tiempo real.

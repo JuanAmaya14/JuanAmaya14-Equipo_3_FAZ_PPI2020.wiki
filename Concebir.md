@@ -1,7 +1,8 @@
 **## N° 1 Titulo del Proyecto ## : Earthquake Warning**
 
 **## N° 2 Diagrama de Espina de Pescado ##**
-![](C:\Users\user\Downloads/punto 1)
+
+
 
 **## N° 3 Declaración de la Situación del Problema ##**
 

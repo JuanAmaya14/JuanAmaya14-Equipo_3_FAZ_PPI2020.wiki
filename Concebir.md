@@ -6,7 +6,7 @@
 
 **## N° 3 Declaración de la Situación del Problema ##**
 
-Estudios e investigaciones, realizadas por universidades como EAFIT, aseveran que en la ciudad de Medellín en el departamento de Antioquia, los barrios ubicados en suelos sensibles se verían afectados por temblores y terremotos. Se debe a que hay casas con materiales de mala calidad y sin sismo resistencia. Esto ocasiona que pueda haber derrumbes, se pierdan viviendas y vidas humanas, y ante esta situación desarrollaremos una App y un dispositivo que permita que las personas que se den cuenta en qué momento se presenta un temblor o terremoto.
+Estudios e investigaciones, realizadas por universidades como EAFIT, aseveran que en la ciudad de Medellín en el departamento de Antioquia no resistiría un terremoto por la cercanía con el anillo de fuego esto en los barrios ubicados en suelos sensibles, y esto ocasiona derrumbes en caso de un terremoto de las casas con materiales de mala calidad y sin sismo resistencia. Y ante esta situación desarrollaremos una App y un dispositivo que permita que las personas que se den cuenta en qué momento se presenta un temblor o terremoto.
 
 **##N° 4 Identificación de los interesados##**
 

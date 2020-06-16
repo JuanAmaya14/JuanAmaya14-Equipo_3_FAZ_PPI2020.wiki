@@ -20,5 +20,6 @@ Estudios e investigaciones, realizadas por universidades como EAFIT, aseveran qu
 
 
 **##N° 5 Visión del Producto##**
+![4](https://user-images.githubusercontent.com/66374583/84829022-aa264980-afec-11ea-990e-031ce0383047.png)
 
 Es un Proyecto para personas que vivan en suelos sensibles que tienen casas sin sismo resistencia. Se llama Earthquake Warning y es una aplicación móvil que permite a las personas saber en qué momento se presenta un temblor o terremoto, esto por medio de notificación o alarma, a diferencia de otros aplicativos tenemos un dispositivo fijo que detecta terremotos o temblores en la zona donde este ubicado, esto conectado por wifi al aplicativo, nuestro producto es sencillo y permite saber cuándo se presenta un terremoto en tiempo real.

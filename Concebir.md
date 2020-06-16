@@ -12,7 +12,8 @@ Estudios e investigaciones, realizadas por universidades como EAFIT, aseveran qu
 **##N° 4 Identificación de los interesados##**
 ![1](https://user-images.githubusercontent.com/66374583/84828083-1607b280-afeb-11ea-8eaf-c4ef27ad68b6.png)
 ![2](https://user-images.githubusercontent.com/66374583/84828366-8e6e7380-afeb-11ea-8196-950c2d781326.png)
-![3](https://user-images.githubusercontent.com/66374583/84828587-ea38fc80-afeb-11ea-9c03-12d855d4efb1.png)
+![3](https://user-images.githubusercontent.com/66374583/84831358-c926da80-aff0-11ea-958a-815c13922dc0.png)
+
 
 -Personas que usaran el sistema: Personas que vivan en suelos sensibles o casas sin sismo resistencia.
 -Personas interesadas en el sistema: Profesores de geología o encargados de terremotos.

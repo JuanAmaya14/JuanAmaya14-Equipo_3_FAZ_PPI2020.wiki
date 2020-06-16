@@ -1,7 +1,7 @@
 **## N° 1 Titulo del Proyecto ## : Earthquake Warning**
-[img]https://i.imgur.com/3xEhJmp.png[/img]
-**## N° 2 Diagrama de Espina de Pescado ##**
 
+**## N° 2 Diagrama de Espina de Pescado ##**
+[img]https://i.imgur.com/3xEhJmp.png[/img]
 
 
 **## N° 3 Declaración de la Situación del Problema ##**

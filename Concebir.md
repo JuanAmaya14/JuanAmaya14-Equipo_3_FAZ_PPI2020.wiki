@@ -21,4 +21,5 @@ Estudios e investigaciones, realizadas por universidades como EAFIT, aseveran qu
 
 **##N° 5 Visión del Producto##**
 ![4](https://user-images.githubusercontent.com/66374583/84830888-f3c46380-afef-11ea-9efb-94c7679c915d.png)
-![5](https://user-images.githubusercontent.com/66374583/84829447-6a139680-afed-11ea-9468-cfff38a9dc7e.png)
+![5](https://user-images.githubusercontent.com/66374583/84831060-49990b80-aff0-11ea-805b-ce2142241f6a.png)
+

@@ -12,7 +12,9 @@ Estudios e investigaciones, realizadas por universidades como EAFIT, aseveran qu
 Ante esta situación desarrollaremos una App y un dispositivo que permita que las personas que se den cuenta en qué momento se presenta un temblor o terremoto.
 
 
+
 **##N° 4 Identificación de los interesados##**
+
 ![1](https://user-images.githubusercontent.com/66374583/84831650-59651f80-aff1-11ea-991d-1017303187f9.png)
 ![2](https://user-images.githubusercontent.com/66374583/84828366-8e6e7380-afeb-11ea-8196-950c2d781326.png)
 ![3](https://user-images.githubusercontent.com/66374583/84831358-c926da80-aff0-11ea-958a-815c13922dc0.png)

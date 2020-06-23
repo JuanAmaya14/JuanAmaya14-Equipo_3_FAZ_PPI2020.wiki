@@ -1,7 +1,7 @@
 # Earthquake Warning
 
 ## Diagrama de Espina de Pescado ##**
-![Pescado](https://user-images.githubusercontent.com/66374583/84821892-7bef3c80-afe1-11ea-9b22-a4345ff79c2b.png)
+![dibujo](https://user-images.githubusercontent.com/66374583/85466161-3d242e00-b56f-11ea-8915-7d44892ba6f2.png)
 
 
 

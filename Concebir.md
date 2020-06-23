@@ -28,6 +28,6 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
 
 **##N° 5 Visión del Producto##**
 
-![4](https://user-images.githubusercontent.com/66374583/84830888-f3c46380-afef-11ea-9efb-94c7679c915d.png)
+![4](https://user-images.githubusercontent.com/66374583/85475776-449e0400-b57c-11ea-80bd-af6ef03d8d38.png)
 ![5](https://user-images.githubusercontent.com/66374583/84831060-49990b80-aff0-11ea-805b-ce2142241f6a.png)
 

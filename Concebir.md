@@ -1,13 +1,13 @@
 # Earthquake Warning
 
-## Diagrama de Espina de Pescado ##**
+**## Diagrama de Espina de Pescado ##**
 ![dibujo](https://user-images.githubusercontent.com/66374583/85466161-3d242e00-b56f-11ea-8915-7d44892ba6f2.png)
 
 
 
 **## N° 3 Declaración de la Situación del Problema ##**
 
-Estudios e investigaciones, realizadas por universidades como EAFIT, aseveran que en la ciudad de Medellín en el departamento de Antioquia no resistiría un terremoto por la cercanía con el anillo de fuego, esto en los barrios ubicados en suelos sensibles o casas sin sismo resistencia son más propensos a derrumbes en caso de un terremoto.
+Estudios e investigaciones, realizadas por la universidad EAFIT, aseveran que la ciudad de Medellín del departamento de Antioquia, no resistiría un terremoto por la cercanía con el anillo de fuego. Además los barrios ubicados en suelos sensibles y casas sin sismo resistencia son más vulnerables en caso de un terremoto.
 
 Ante esta situación desarrollaremos una App y un dispositivo que permita que las personas que se den cuenta en qué momento se presenta un temblor o terremoto.
 

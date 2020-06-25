@@ -31,3 +31,27 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
 ![4](https://user-images.githubusercontent.com/66374583/85476022-d574df80-b57c-11ea-9771-69a724c6626d.png)
 ![5](https://user-images.githubusercontent.com/66374583/85484748-1117a580-b58d-11ea-8881-137598a2222b.png)
 
+
+
+<table>
+  <tr>
+    <th>Hoy</th>
+    <th>Mañana</th>
+    <th>Sábado</th>
+  </tr>
+  <tr>
+    <td>Soleado</td>
+    <td>Mayormente soleado</td>
+    <td>Parcialmente nublado</td>
+  </tr>
+  <tr>
+    <td>19°C</td>
+    <td>17°C</td>
+    <td>12°C</td>
+  </tr>
+  <tr>
+    <td>E 13 km/h</td>
+    <td>E 11 km/h</td>
+    <td>S 16 km/h</td>
+  </tr>
+</table>

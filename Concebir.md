@@ -64,7 +64,7 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
         <td>Miércoles, viernes, sábados y domingos</td>
         <td>Usuario final que necesita la app</td>
     </tr>
-  </tr>
+ 
 </table>
 **##N° 5 Visión del Producto##**
 

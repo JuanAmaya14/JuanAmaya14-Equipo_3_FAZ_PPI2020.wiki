@@ -81,5 +81,37 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       </td>
     </tr>
   </table>
-![5](https://user-images.githubusercontent.com/66374583/85484748-1117a580-b58d-11ea-8881-137598a2222b.png)
-
+ <table>
+    <tr>
+      <th>Interesados</th>
+      <th>Necesidades</th>
+      <th>Características del Producto</th>
+      <th>Beneficios</th>
+    </tr>
+    <tr>
+      <td>-Profesores de la Media Técnica
+        Asesores del proyecto.
+        </td>
+      <td>-Disminuir la pérdida de vidas causadas por terremotos o temblores</td>
+      <td>-Permitir al usuario por medio de notificación o alarma saber cuándo se presenta un terremoto.</td>
+      <td>-Preparar mejor a las personas ante esas situaciones que son impredecibles mediante una guía sobre terremotos.</td>
+    </tr>
+    <tr>
+      <td>-Personas que viven en suelos sensibles
+        Usuarios principales</td>
+      <td>-Mejorar la atención del entorno </td>
+      <td>-Construir o diseñar un dispositivo o aparato fijo que detecte terremotos.</td>
+      <td>-Brindar una manera más de saber en qué momento se presenta un terremoto.</td>
+    </tr>
+    <tr>
+      <td>-Expertos sobre terremotos
+        Proporcionan datos y conceptos.</td>
+      <td>-Alertar de terremotos o temblores</td>
+      <td>-Darle a conocer consejos o indicaciones de que hacer en caso en un terremoto.</td>
+      <td>-Notificar al usuario cuando se presenta un terremoto en tiempo real.</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>-Ayudar a que las personas conozcan sobre los terremotos</td>
+    </tr>
+  </table>

@@ -78,9 +78,9 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
         <p>temblor o terremoto, esto por medio de notificación o alarma, a diferencia de otros aplicativos tenemos un</p>
         <p>dispositivo o aparato fijo que detecta terremotos o temblores en la zona donde esté ubicado, esto conectado por</p>
         <p>wifi al aplicativo, nuestro producto es sencillo y permite saber cuándo se presenta un terremoto en tiempo real.</p>
-      </td>
-    </tr>
+      </td>  </tr>
   </table>
+
    <table>
     <tr>
       <th>Interesados</th>
@@ -114,7 +114,5 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       <td><b>-I.E Francisco Antonio Zea</b>
         Establecen rutas de evacuación</td>
       <td>-Ayudar a que las personas conozcan sobre los terremotos</td>
-
-
     </tr>
   </table>

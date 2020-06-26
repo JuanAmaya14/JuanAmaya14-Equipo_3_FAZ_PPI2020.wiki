@@ -16,8 +16,8 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
 **##N° 4 Identificación de los interesados##**
 
 <table>
-  <tr>
-    <th></th>
+    <tr>
+      <th></th>
       <th><b>Nombre</b></th>
       <th><b>Función</b></th>
       <th><b>Relevancia</b></th>
@@ -27,9 +27,9 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       <th><b>Conocimientos</b></th>
       <th><b>Disponibilidad</b></th>
       <th><b>Objetivos</b></th>
-  </tr>
-  <tr>
-     <td><b>interesado #1</b></td>
+    </tr>
+    <tr>
+      <td><b>interesado #1</b></td>
       <td>Personas que viven en suelos sensibles</td>
       <td>Civil-Usuario</td>
       <td>Alta</td>
@@ -39,9 +39,9 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       <td>Conocer sobre terremotos</td>
       <td>Miércoles, viernes, sábados y domingos</td>
       <td>Usuario final que necesita la app</td>
-  </tr>
-  <tr>
-     <td><b>interesado #2</b></td>
+    </tr>
+    <tr>
+      <td><b>interesado #2</b></td>
       <td>Profesores de Geología o encargados de evacuación</td>
       <td>Asesor sobre terremotos</td>
       <td>Media</td>
@@ -51,21 +51,35 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       <td>Sobre terremotos y Geología</td>
       <td>Domingos y festivos</td>
       <td>Asesorar, instruir y enseñar sobre los sismos.</td>
-  </tr>
-  <tr>
-     <td><b>interesado #3</b></td>
-        <td>Personas que viven en suelos sensibles</td>
-        <td>Civil-Usuario</td>
-        <td>Alta</td>
-        <td>Habitante que vive en suelos sensibles</td>
-        <td>322 5053679</td>
-        <td>Hacer uso de la aplicación.</td>
-        <td>Conocer sobre terremotos</td>
-        <td>Miércoles, viernes, sábados y domingos</td>
-        <td>Usuario final que necesita la app</td>
     </tr>
- 
-</table>
+    <tr>
+      <td><b>interesado #3</b></td>
+      <td>Personas que viven en suelos sensibles</td>
+      <td>Civil-Usuario</td>
+      <td>Alta</td>
+      <td>Habitante que vive en suelos sensibles</td>
+      <td>322 5053679</td>
+      <td>Hacer uso de la aplicación.</td>
+      <td>Conocer sobre terremotos</td>
+      <td>Miércoles, viernes, sábados y domingos</td>
+      <td>Usuario final que necesita la app</td>
+    </tr>
+    <tr>
+      <td><b>interesado #4</b></td>
+      <td>Media tecnica I.E Francisco Antonio Zea</td>
+      <td>Docencia</td>
+      <td>Alta</td>
+      <td>Instruir a los desarrolladores del sistema</td>
+      <td>cmtecnica10@elpoli.edu.co</td>
+      <td>Verificar el correcto funcionamiento del sistema desarrollado</td>
+      <td>Programacion y algoritmos</td>
+      <td>Todos los dias</td>
+      <td>Lograr que el estudiante cree la aplicacion que
+        cumpa con sus objetivos
+      </td>
+    </tr>
+  </table>
+
 **##N° 5 Visión del Producto##**
 
  <table>

@@ -14,7 +14,47 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
 
 
 **##N° 4 Identificación de los interesados##**
+<table>
 
+    <tr>
+      <td class="blue"><b>Nombre</b></td>
+      <td>Personas que viven en suelos sensibles</td>
+    </tr>
+    <tr>
+      <td class="blue"><b>Función</b></td>
+
+      <td>Civil-Usuario</td>
+    </tr>
+    <tr>
+      <td class="blue"><b>Relevancia</b></td>
+      <td>Alta</td>
+    </tr>
+    <tr>
+      <td class="blue"><b>Rol en el sistema</b></td>
+      <td>Habitante que vive en suelos sensibles</td>
+    </tr>
+    <tr>
+      <td class="blue"><b>contacto</b></td>
+      <td>322 5053679</td>
+    </tr>
+    <tr>
+      <td class="blue"><b>Responsabilidades</b></td>
+      <td>Hacer uso de la aplicación.</td>
+    </tr>
+    <tr>
+      <td class="blue"><b>Conocimientos</b></td>
+      <td>Conocer sobre terremotos</td>
+    </tr>
+    <tr>
+      <td class="blue"><b>Disponibilidad</b></td>
+      <td>Miércoles, viernes, sábados y domingos</td>
+    </tr>
+    <tr>
+      <td class="blue"><b>Objetivos</b></td>
+      <td>Usuario final que necesita la app</td>
+    </tr>
+
+  </table>
 ![1](https://user-images.githubusercontent.com/66374583/84831650-59651f80-aff1-11ea-991d-1017303187f9.png)
 ![2](https://user-images.githubusercontent.com/66374583/84828366-8e6e7380-afeb-11ea-8196-950c2d781326.png)
 ![3](https://user-images.githubusercontent.com/66374583/84831358-c926da80-aff0-11ea-958a-815c13922dc0.png)

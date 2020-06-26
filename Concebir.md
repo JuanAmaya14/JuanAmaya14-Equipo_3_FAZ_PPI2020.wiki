@@ -81,7 +81,7 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       </td>
     </tr>
   </table>
- <table>
+  <table>
     <tr>
       <th>Interesados</th>
       <th>Necesidades</th>
@@ -111,7 +111,11 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       <td>-Notificar al usuario cuando se presenta un terremoto en tiempo real.</td>
     </tr>
     <tr>
-      <td></td>
+      <td>-Media técnica I.E Francisco Antonio Zea
+        Establecen rutas de evacuación
+        </td>
       <td>-Ayudar a que las personas conozcan sobre los terremotos</td>
+
+
     </tr>
   </table>

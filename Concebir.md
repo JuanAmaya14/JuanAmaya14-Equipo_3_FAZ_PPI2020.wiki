@@ -68,6 +68,18 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
 </table>
 **##N° 5 Visión del Producto##**
 
-![4](https://user-images.githubusercontent.com/66374583/85476022-d574df80-b57c-11ea-9771-69a724c6626d.png)
+ <table>
+    <tr>
+      <th><b>Tablero de vision</b></th>
+    </tr>
+    <tr>
+     <td><p>Es un Proyecto para personas que vivan en suelos sensibles que tienen casas sin sismo resistencia. Se llama</p>
+        <p>Earthquake Warning y es una aplicación móvil que permite a las personas saber en qué momento se presenta un</p>
+        <p>temblor o terremoto, esto por medio de notificación o alarma, a diferencia de otros aplicativos tenemos un</p>
+        <p>dispositivo o aparato fijo que detecta terremotos o temblores en la zona donde esté ubicado, esto conectado por</p>
+        <p>wifi al aplicativo, nuestro producto es sencillo y permite saber cuándo se presenta un terremoto en tiempo real.</p>
+      </td>
+    </tr>
+  </table>
 ![5](https://user-images.githubusercontent.com/66374583/85484748-1117a580-b58d-11ea-8881-137598a2222b.png)
 

@@ -87,7 +87,7 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       <th><b>Tablero de vision</b></th>
     </tr>
     <tr>
-     <td><p>Es un Proyecto para personas que viven en suelos sensibles o viven en casas sin normas de sismo resistencia. Se llama</p>
+     <td><p>Es un Proyecto para personas que viven en suelos sensibles o en casas sin normas de sismo resistencia. Se llama</p>
         <p>Earthquake Warning y es una aplicación móvil que permite a las personas saber en qué momento se presenta un</p>
         <p>temblor o terremoto, esto por medio de notificación o alarma, a diferencia de otros aplicativos tenemos un</p>
         <p>dispositivo o aparato fijo que detecta terremotos o temblores en la zona donde esté ubicado, esto conectado por</p>

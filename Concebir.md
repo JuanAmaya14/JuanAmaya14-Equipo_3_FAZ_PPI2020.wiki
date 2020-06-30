@@ -7,7 +7,7 @@
 
 **## N° 3 Declaración de la Situación del Problema ##**
 
-Estudios e investigaciones, realizadas por la universidad EAFIT, aseveran que la ciudad de Medellín del departamento de Antioquia, no resistiría un terremoto por la cercanía con el anillo de fuego. Además los barrios ubicados en suelos sensibles y casas sin sismo resistencia son más vulnerables en caso de un terremoto.
+Estudios e investigaciones, realizadas por la universidad EAFIT, aseveran que la ciudad de Medellín del departamento de Antioquia, no resistiría un terremoto por la cercanía con el anillo de fuego. Además los barrios ubicados en suelos sensibles y casas sin normas de sismo resistencia son más vulnerables en caso de un terremoto.
 
 Ante esta situación desarrollaremos una App y un dispositivo que permita que las personas que se den cuenta en qué momento se presenta un temblor o terremoto.
 
@@ -87,7 +87,7 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       <th><b>Tablero de vision</b></th>
     </tr>
     <tr>
-     <td><p>Es un Proyecto para personas que vivan en suelos sensibles que tienen casas sin sismo resistencia. Se llama</p>
+     <td><p>Es un Proyecto para personas que viven en suelos sensibles o viven en casas sin normas de sismo resistencia. Se llama</p>
         <p>Earthquake Warning y es una aplicación móvil que permite a las personas saber en qué momento se presenta un</p>
         <p>temblor o terremoto, esto por medio de notificación o alarma, a diferencia de otros aplicativos tenemos un</p>
         <p>dispositivo o aparato fijo que detecta terremotos o temblores en la zona donde esté ubicado, esto conectado por</p>

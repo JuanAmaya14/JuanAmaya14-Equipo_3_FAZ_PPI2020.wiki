@@ -130,3 +130,62 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       <td>-Ayudar a que las personas conozcan sobre los terremotos</td>
     </tr>
   </table>
+
+**##N° 6 Validacion##**
+
+<table>
+    <tr>
+      <th>Nombre del usuario</th>
+      <th>cargo</th>
+      <th>¿Porque es importande y util la idea del proyecto?</th>
+      <th>¿Cual es su publico (a quien le serviria)?</th>
+      <th>Firma</th>
+    </tr>
+    <tr>
+      <td>Liliana Maria Peres Yepez</td>
+      <td>Ama de casa</td>
+      <td>El proytecto es importante, porque al momento
+        de detectar un terremoto, uno puede alertarse y salvarse
+      </td>
+      <td>Para un publico que viven en casas sin sismo resistenia y que viven en suelos sensibles</td>
+      <td>Liliana Maria Peres Yepez</td>
+    </tr>
+    <tr>
+      <td>Juan carlos Amaya Rojo</td>
+      <td>Ingeniero Electrónico Independiente
+      </td>
+      <td>Es importante porque permite detectar sismos y así establecer rutas de evacuación
+      </td>
+      <td>Es para un público que viven en
+        hogares sin normas de sismo resistencia
+      </td>
+      <td>Juan carlos Amaya Rojo</td>
+    </tr>
+    <tr>
+      <td>Yurany Muñoz Santanilla</td>
+      <td>
+        Docente de ingles
+      </td>
+      <td>
+        Este proyecto resultaría útil e innovador para nuestra comunidad educativa dado que, fortalecería el proyecto
+        institucional y permitiría incorporar el uso de la tecnología en las campañas de sensibilización como
+        herramienta para la prevención de desastres naturales.
+      </td>
+      <td>Estudiantes y docentes de la institución educativa en primer lugar. Si es amigable la App podría compartirse
+        con otros miembros de nuestra comunidad a saber, padres y ex alumnos.
+      </td>
+      <td>Yurany Muñoz Santanilla
+      </td>
+    </tr>
+    <tr>
+      <td>Magnolia Del Socorro Cárdenas Suárez</td>
+      <td>Asesora Comercial</td>
+      <td>Porque es una manera de tomar medidas de seguridad para estar protegidos y a salvo de esos eventos</td>
+      <td>Para toda persona que tenga un teléfono smartphone y se encuentren en sitios sensibles a estos eventos (como
+        grandes edificios)
+      </td>
+      <td>
+        Magnolia Del Socorro Cárdenas Suárez
+      </td>
+    </tr>
+  </table>

@@ -5,7 +5,7 @@
 
 
 
-**## N° 3 Declaración de la Situación del Problema ##**
+## N° 3 Declaración de la Situación del Problema ##
 
 Estudios e investigaciones, realizadas por la universidad EAFIT, aseveran que la ciudad de Medellín del departamento de Antioquia, no resistiría un terremoto por la cercanía con el anillo de fuego. Además los barrios ubicados en suelos sensibles y casas sin normas de sismo resistencia son más vulnerables en caso de un terremoto.
 
@@ -13,7 +13,7 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
 
 
 
-**##N° 4 Identificación de los interesados##**
+##N° 4 Identificación de los interesados##
 
 <table>
     <tr>
@@ -80,7 +80,7 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
     </tr>
   </table>
 
-**##N° 5 Visión del Producto##**
+##N° 5 Visión del Producto##
 
  <table>
     <tr>
@@ -131,7 +131,7 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
     </tr>
   </table>
 
-**##N° 6 Validacion##**
+##N° 6 Validacion##
 
 <table>
     <tr>

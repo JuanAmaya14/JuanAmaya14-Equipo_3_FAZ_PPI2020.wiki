@@ -53,7 +53,7 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       <td>Asesorar, instruir y enseñar sobre los sismos.</td>
     </tr>
     <tr>
-      <td><b>interesado #4</b></td>
+      <td><b>interesado #3</b></td>
       <td>Media tecnica I.E Francisco Antonio Zea</td>
       <td>Docencia</td>
       <td>Alta</td>

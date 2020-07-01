@@ -53,18 +53,6 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
       <td>Asesorar, instruir y enseñar sobre los sismos.</td>
     </tr>
     <tr>
-      <td><b>interesado #3</b></td>
-      <td>Personas que viven en suelos sensibles</td>
-      <td>Civil-Usuario</td>
-      <td>Alta</td>
-      <td>Habitante que vive en suelos sensibles</td>
-      <td>322 5053679</td>
-      <td>Hacer uso de la aplicación.</td>
-      <td>Conocer sobre terremotos</td>
-      <td>Miércoles, viernes, sábados y domingos</td>
-      <td>Usuario final que necesita la app</td>
-    </tr>
-    <tr>
       <td><b>interesado #4</b></td>
       <td>Media tecnica I.E Francisco Antonio Zea</td>
       <td>Docencia</td>

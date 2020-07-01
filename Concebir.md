@@ -13,7 +13,7 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
 
 
 
-##N° 4 Identificación de los interesados
+## N° 4 Identificación de los interesados
 
 <table>
     <tr>
@@ -80,7 +80,7 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
     </tr>
   </table>
 
-##N° 5 Visión del Producto
+## N° 5 Visión del Producto
 
  <table>
     <tr>
@@ -131,7 +131,7 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
     </tr>
   </table>
 
-##N° 6 Validacion
+## N° 6 Validacion
 
 <table>
     <tr>

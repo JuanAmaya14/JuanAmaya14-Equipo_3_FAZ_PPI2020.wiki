@@ -1,4 +1,4 @@
-**Earthquake Warning**
+# Earthquake Warning
 
 **Integrantes:**
 * Juan Fernando Carrillo Cardenas

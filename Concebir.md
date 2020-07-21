@@ -176,4 +176,11 @@ Ante esta situación desarrollaremos una App y un dispositivo que permita que la
         Magnolia Del Socorro Cárdenas Suárez
       </td>
     </tr>
+<tr>
+<td>Julieth Milena Álvarez Álvarez</td>
+<td>Ama de casa</td>
+<td>Es muy útil e importante porque si sistema se comprueba que si es eficaz y se le diera la patente esta evitaría desastres y muertes.</td>
+<td>Este proyecto le serviría a comunidades y territorios vulnerables es decir zonas de alto riesgo sísmico.</td>
+<td>Julieth Milena Álvarez Álvarez</td>
+</tr>
   </table>

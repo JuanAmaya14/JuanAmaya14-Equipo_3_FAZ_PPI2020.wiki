@@ -1,5 +1,3 @@
-Criterios de Aceptación
-
 -Verificar que el dispositivo funcione
 
 Escenario 1: Dispositivo no funciona dado un dispositivo compradocuando lo conecte con la appentonces no va a conectar y se muestra una notificación: está fallando el dispositivo

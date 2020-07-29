@@ -12,7 +12,7 @@
 
 ## Criterios de Aceptación
 
--Yo como cliente registrado quiero entrar a la app para acceder a las funcionalidades de la app.
+- Yo como cliente registrado quiero entrar a la app para acceder a las funcionalidades de la app.
 
 		1- Verificar que la cuenta esté registrada en la Base de Datos
 		2- Verificar que esté bien escrito el usuario y contraseña

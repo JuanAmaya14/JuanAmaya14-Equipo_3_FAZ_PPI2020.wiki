@@ -1,4 +1,4 @@
-##HISTORIAS DE USUARIO
+## HISTORIAS DE USUARIO
 
 1- Yo como un cliente quiero tener una cuenta registrada para acceder a la cuenta
 
@@ -10,7 +10,7 @@
 
 5- Como cliente quiero aprender a conectar el dispositivo con el celular para poder acceder a las funcionalidades de la app.
 
-##CRITERIOS DE ACEPTACION
+## CRITERIOS DE ACEPTACION
 
 -Verificar que el dispositivo funcione
 
@@ -36,7 +36,7 @@ Cuando le dé a conectar entonces le aparecerá que la conexión ha sido exitosa
 
 Escenario 1: Detecta un terremoto dado un usuario con dispositivo conectado cuando el dispositivo detecte terremoto entonces se le envía una notificación o alarma
 
-##MAPA DE HISTORIAS DE USUARIO
+## MAPA DE HISTORIAS DE USUARIO
 
 ![cuadro](https://user-images.githubusercontent.com/66375146/88739924-64879100-d101-11ea-9c1e-eaba8216d57a.png)
 

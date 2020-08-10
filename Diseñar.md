@@ -6,7 +6,7 @@
  - 1- Verificar que la cuenta esté registrada en la Base de Datos
  - 2- Verificar que esté bien escrito el usuario y contraseña
  - 3- Permitir las funcionalidades de la app
-	<br>
+	<br/>
 2. Como cliente deseo tener consejos y/o indicaciones de que hacer en caso de terremoto para estar preparado.
 
 - 1- Estar registrado a la app

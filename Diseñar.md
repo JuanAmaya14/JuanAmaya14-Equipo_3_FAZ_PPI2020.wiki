@@ -12,7 +12,7 @@
 * 1- Estar registrado a la app
 * 2- Iniciar Sesión y permitir acceso.
 
-**3. Yo como cliente quiero ver el registro de terremotos para saber a qué hora ocurrió uno. **
+**3. Yo como cliente quiero ver el registro de terremotos para saber a qué hora ocurrió uno.**
 
 * 1- Comprobar que si estén registrados
 * 2- Verificar si tiene registro de terremotos

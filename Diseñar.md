@@ -3,9 +3,9 @@
 
 - Yo como cliente registrado quiero entrar a la app para acceder a las funcionalidades de la app.
 
-		1- Verificar que la cuenta esté registrada en la Base de Datos
-		2- Verificar que esté bien escrito el usuario y contraseña
-		3- Permitir las funcionalidades de la app
+1- Verificar que la cuenta esté registrada en la Base de Datos
+2- Verificar que esté bien escrito el usuario y contraseña
+3- Permitir las funcionalidades de la app
 	
 - Como cliente deseo tener consejos y/o indicaciones de que hacer en caso de terremoto para estar preparado.
 

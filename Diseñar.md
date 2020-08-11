@@ -40,3 +40,58 @@ https://marvelapp.com/eg5bjh1
 
 ## Validacion
 
+<table>
+    <tr>
+      <th>Nombre del usuario</th>
+      <th>cargo</th>
+      <th>¿Es clara la forma cómo el prototipo soluciona el problema?</th>
+      <th>¿Que sugerencias tiene? ¿Es fácil de usar?</th>
+      <th>Firma</th>
+    </tr>
+    <tr>
+      <td>Liliana Maria Peres Yepez</td>
+      <td>Ama de casa</td>
+      <td>Si, el proyecto esta claro</td>
+      <td>No hay sugerencias, si se ve facil de usar</td>
+      <td>Liliana Maria Peres Yepez</td>
+    </tr>
+    <tr>
+      <td>Juan carlos Amaya Rojo</td>
+      <td>Ingeniero Electrónico Independiente
+      </td>
+      <td>Si, porque el dispositivo avisa del terremoto asi evitando accidentes
+      </td>
+      <td>No tengo sugerencias, sera facil porque se podra conectar a la app por celular
+      </td>
+      <td>Juan carlos Amaya Rojo</td>
+    </tr>
+    <tr>
+      <td>Yurany Muñoz Santanilla</td>
+      <td>
+        Docente de ingles
+      </td>
+      <td>
+       ////////////////////////////////////////
+      </td>
+      <td>///////////////////////////////////////
+      </td>
+      <td>Yurany Muñoz Santanilla
+      </td>
+    </tr>
+    <tr>
+      <td>Magnolia Del Socorro Cárdenas Suárez</td>
+      <td>Asesora Comercial</td>
+      <td>////////////////////////////</td>
+      <td>/////////////////////////////////</td>
+      <td>
+        Magnolia Del Socorro Cárdenas Suárez
+      </td>
+    </tr>
+<tr>
+<td>Julieth Milena Álvarez Álvarez</td>
+<td>Ama de casa</td>
+<td>////////////////////////////////////</td>
+<td>/////////////////////////////////////</td>
+<td>Julieth Milena Álvarez Álvarez</td>
+</tr>
+  </table>

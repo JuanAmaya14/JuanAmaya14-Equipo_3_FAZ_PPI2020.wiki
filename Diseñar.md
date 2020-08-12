@@ -11,12 +11,14 @@
 
 * 1- Estar registrado a la app
 * 2- Iniciar Sesión y permitir acceso.
+* 3- Estar ubicado en la pantalla: Guía
 
 **3. Yo como cliente quiero ver el registro de terremotos para saber a qué hora ocurrió uno.**
 
-* 1- Comprobar que si estén registrados
-* 2- Verificar si tiene registro de terremotos
-* 3- Verificar si está conectado a un dispositivo
+* 1- Estar ubicado en la pantalla: Dispositivos
+* 2- Comprobar que si estén registrados
+* 3- Verificar si tiene registro de terremotos
+* 4- Verificar si está conectado a un dispositivo
 
 **4. Yo como cliente quiero que la aplicación me avise inmediatamente cuando detecte un terremoto para poder tomar precauciones.**
 

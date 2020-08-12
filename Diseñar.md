@@ -42,7 +42,7 @@ https://marvelapp.com/eg5bjh1
 
 ## Flujo de tareas
 
-![flujo de tareas](https://user-images.githubusercontent.com/66374583/89851702-c0ff9d00-db52-11ea-96ad-96aa696dfa10.png)
+![flujo de tareas](https://user-images.githubusercontent.com/66374583/89970582-bf031000-dc1e-11ea-8c75-1c1649d73975.png)
 
 ## Validacion
 

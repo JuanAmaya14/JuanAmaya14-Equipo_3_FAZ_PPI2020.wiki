@@ -40,9 +40,6 @@
 
 https://marvelapp.com/eg5bjh1
 
-## Flujo de tareas
-
-![flujo de tareas](https://user-images.githubusercontent.com/66374583/89970582-bf031000-dc1e-11ea-8c75-1c1649d73975.png)
 
 ## Validacion
 
@@ -101,3 +98,11 @@ https://marvelapp.com/eg5bjh1
 <td>Julieth Milena Álvarez Álvarez</td>
 </tr>
   </table>
+
+## Cuadro de objetos aplicando metodologia OOUX
+
+![OOUX](https://user-images.githubusercontent.com/66374583/89969516-35524300-dc1c-11ea-9073-e357a9149b93.png)
+
+## Flujo de tareas
+
+![flujo de tareas](https://user-images.githubusercontent.com/66374583/89970582-bf031000-dc1e-11ea-8c75-1c1649d73975.png)

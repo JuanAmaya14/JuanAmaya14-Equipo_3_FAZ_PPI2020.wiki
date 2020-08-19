@@ -101,7 +101,7 @@ https://marvelapp.com/eg5bjh1
 
 ## Cuadro de objetos aplicando metodologia OOUX
 
-![OOUX](https://user-images.githubusercontent.com/66374583/89969516-35524300-dc1c-11ea-9073-e357a9149b93.png)
+![OOUX](https://user-images.githubusercontent.com/66374583/90583147-0fd1b600-e195-11ea-992f-924b57e2018d.png)
 
 ## Flujo de tareas
 

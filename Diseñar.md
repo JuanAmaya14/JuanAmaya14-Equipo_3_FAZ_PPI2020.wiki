@@ -105,4 +105,4 @@ https://marvelapp.com/eg5bjh1
 
 ## Flujo de tareas
 
-![flujo de tareas](https://user-images.githubusercontent.com/66374583/89970582-bf031000-dc1e-11ea-8c75-1c1649d73975.png)
+![flujo de tareas](https://user-images.githubusercontent.com/66374583/90582525-8ec5ef00-e193-11ea-8f09-be596de5394e.png)

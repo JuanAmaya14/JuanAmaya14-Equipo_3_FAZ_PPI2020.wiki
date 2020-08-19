@@ -93,8 +93,8 @@ https://marvelapp.com/eg5bjh1
 <tr>
 <td>Julieth Milena Álvarez Álvarez</td>
 <td>Ama de casa</td>
-<td>////////////////////////////////////</td>
-<td>/////////////////////////////////////</td>
+<td>El proyecto está muy claro</td>
+<td>No hay ninguna sugerencia, es fácil de usar</td>
 <td>Julieth Milena Álvarez Álvarez</td>
 </tr>
   </table>

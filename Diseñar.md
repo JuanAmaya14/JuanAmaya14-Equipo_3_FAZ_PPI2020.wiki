@@ -74,9 +74,9 @@ https://marvelapp.com/eg5bjh1
         Docente de ingles
       </td>
       <td>
-       ////////////////////////////////////////
+       Segun lo que comprendi, el proposito de la app es crear una alerta cuando se presente un terremoto, pues, en los prototipos mostrados, habla de terremotos
       </td>
-      <td>///////////////////////////////////////
+      <td>Si es facil de usar, personalmente me gustaria la app mas sencilla sin tantas rutas de acceso, tambien podrian poner una version en ingles.
       </td>
       <td>Yurany Muñoz Santanilla
       </td>
@@ -84,8 +84,8 @@ https://marvelapp.com/eg5bjh1
     <tr>
       <td>Magnolia Del Socorro Cárdenas Suárez</td>
       <td>Asesora Comercial</td>
-      <td>////////////////////////////</td>
-      <td>/////////////////////////////////</td>
+      <td>Si, se explica bien, el dispositivo que detecta los terremotos es innovador </td>
+      <td>No veo necesaria ninguna sugerencia el proyecto es claro</td>
       <td>
         Magnolia Del Socorro Cárdenas Suárez
       </td>

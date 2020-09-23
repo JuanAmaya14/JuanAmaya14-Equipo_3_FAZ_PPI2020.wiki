@@ -30,7 +30,7 @@
       <td>Configuración</td>
     </tr>
     <tr>
-      <td>Terremoto (x5)</td>
+      <td>Boton</td>
       <td>Logo_EW_Inicio</td>
       <td></td>
       <td>Inicio de Sesión</td>
@@ -42,7 +42,6 @@
 <td></td>
 
 </tr>
-
 
 <tr>
 <td>Alarma</td>

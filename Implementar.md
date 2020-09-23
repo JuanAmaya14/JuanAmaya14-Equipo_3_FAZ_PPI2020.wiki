@@ -12,14 +12,14 @@
     </tr>
     <tr>
       <td>Etiqueta</td>
-      <td>Registro de terremotos</td>
+      <td>Registro de terremotos_Titulo_Registro</td>
       <td>Header_EW (x10)</td>
       <td>Principal</td>
       <td>Earthquake Warning</td>
     </tr>
     <tr>
       <td>Logo</td>
-      <td>¿Que son los terremotos?</td>
+      <td>Boton_img</td>
       <td>Lista_Dispositivos</td>
       <td>Guia (x3)</td>
     </tr>
@@ -39,12 +39,14 @@
 <tr>
 <td>Parrafo_Guia (x3)</td>
 <td>Logo_EW_Header</td>
-<td></td>
+<td>Guia_Titulo_Botones</td>
 
 </tr>
 
 <tr>
 <td>Alarma</td>
+<td>Configuración_label_img</td>
+<td></td>
 </tr>
 
 
@@ -54,6 +56,6 @@
 
 
 <tr>
-<td>Noticias</td>
+<td>Titulo</td>
 </tr>
   </table>

@@ -3,10 +3,10 @@
 
 ## Inventario de Servicios
 
-**GET/ usuario -----> Muestra - Entrega todos los usuarios **
+**GET/ usuario -----> Muestra - Entrega todos los usuarios**
 
 
-** POST/ usuario-----> Añade un nuevo usuario **
+**POST/ usuario-----> Añade un nuevo usuario**
       <br/>
       * Cod_U Se le asigna un codigo al registrarse
       <br/>

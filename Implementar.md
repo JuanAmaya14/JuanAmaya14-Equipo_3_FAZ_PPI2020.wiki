@@ -1,7 +1,7 @@
 ## Modelo Entidad Relación (MER)
 ![2](https://user-images.githubusercontent.com/66374583/93958786-e3bdcd80-fd1c-11ea-8912-94b589e4e731.png)
 
-
+## Inventario de Componentes
 <table>
     <tr>
       <th>Atomos</th>
@@ -13,28 +13,34 @@
     <tr>
       <td>Etiqueta</td>
       <td>Registro de terremotos</td>
+      <td>Header_EW (x10)</td>
+      <td>Principal</td>
       <td>Earthquake Warning</td>
-      <td>Dispositivo</td>
     </tr>
     <tr>
       <td>Logo</td>
       <td>¿Que son los terremotos?</td>
-      <td>Dispositivos (x4) Dispositivo 1 (x4) Dispositivo 2 (x4)</td>
+      <td>Lista_Dispositivos</td>
       <td>Guia (x3)</td>
     </tr>
     <tr>
-      <td>Dispositivos (x4)</td>
-      <td>¿Que hacer en caso de un terremoto?</td>
-      <td>Guia ¿Que hacer en caso de un terremoto? ¿Que son los terremotos?</td>
-      <td>Configuracion</td>
+      <td>Imagen_Menu</td>
+      <td>Boton_Guia (x3)</td>
+      <td>Menu (x10)</td>
+      <td>Configuración</td>
     </tr>
     <tr>
       <td>Terremoto (x5)</td>
-      
+      <td>Logo_EW_Inicio</td>
+      <td></td>
+      <td>Inicio de Sesión</td>
     </tr>
 
 <tr>
-<td>Guia (x3)</td>
+<td>Parrafo_Guia (x3)</td>
+<td>Logo_EW_Header</td>
+<td></td>
+
 </tr>
 
 

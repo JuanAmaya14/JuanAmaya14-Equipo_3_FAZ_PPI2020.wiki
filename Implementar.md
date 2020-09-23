@@ -23,15 +23,32 @@
       <td>Guia (x3)</td>
     </tr>
     <tr>
-      <td><b>-Expertos sobre terremotos</b>
-        Proporcionan datos y conceptos.</td>
-      <td>-Alertar de terremotos o temblores</td>
-      <td>-Darle a conocer consejos o indicaciones de que hacer en caso en un terremoto.</td>
-      <td>-Notificar al usuario cuando se presenta un terremoto en tiempo real.</td>
+      <td>Dispositivos (x4)</td>
+      <td>¿Que hacer en caso de un terremoto?</td>
+      <td>Guia ¿Que hacer en caso de un terremoto? ¿Que son los terremotos?</td>
+      <td>Configuracion</td>
     </tr>
     <tr>
-      <td><b>-I.E Francisco Antonio Zea</b>
-        Establecen rutas de evacuación</td>
-      <td>-Ayudar a que las personas conozcan sobre los terremotos</td>
+      <td>Terremoto (x5)</td>
+      
     </tr>
+
+<tr>
+<td>Guia (x3)</td>
+</tr>
+
+
+<tr>
+<td>Alarma</td>
+</tr>
+
+
+<tr>
+<td>Notificacion</td>
+</tr>
+
+
+<tr>
+<td>Noticias</td>
+</tr>
   </table>

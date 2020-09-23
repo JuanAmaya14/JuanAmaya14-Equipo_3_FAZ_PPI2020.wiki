@@ -19,5 +19,44 @@ POST/ usuario-----> Añade un nuevo usuario
 <p>
 DELETE/ usuario / Cod_U ----> Elimina usuario por Codigo
 </p>
+<p>
+POST/ Dispositivo-----> Añade un nuevo Dispositivo
+      <br/>
+      Cod_Dispositivo --  Codigo del Dispositivo
+      <br/>
+      Estado -- ON OFF Activado Desactivado
+<br/>
+      Notificacion  -- ON OFF Activado Desactivado Notificación del celular 
+<br/>     
+      Alarma -- ON OFF Activado Desactivado Alarma del celular 
+<br/>
+      Cod_U -- FK, una clave externa 
+</p>
+
+<p>
+GET/ Dispositivo / Cod_U ----> Muestra los dispositivos registrados de un usuario
+</p>
+
+<p>
+DELETE/ Dispositivo / Cod_Dispositivo ----> Elimina Dispositivo por Codigo
+</p>
+
+<p>
+GET/ Registro de Terremotos / Cod_Dispositivos ----> Muestra el Registro de Terremotos de un Dispositivo
+</p>
+
+<p>
+POST/ Registro de Terremoto ----> Añade un nuevo Registro
+<br/>
+Cod_Registro -- Codigo del Registro
+<br/>
+Fecha -- DD/MM/AA
+<br/>
+Hora -- Hora
+<br/>
+Duracion -- Duración del terremto
+<br/>
+Cod_Dispositivo -- Clave externa, del dispositivo que detectó un terremoto
+</p>
 
 

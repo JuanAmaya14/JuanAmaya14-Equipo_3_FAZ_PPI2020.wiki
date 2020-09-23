@@ -52,6 +52,7 @@
 
 <tr>
 <td>Notificacion</td>
+<td>Inicio_label_input</td>
 </tr>
 
 

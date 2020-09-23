@@ -3,10 +3,10 @@
 
 ## Inventario de Servicios
 
-**GET/ usuario -----> Muestra - Entrega todos los usuarios
+**GET/ usuario -----> Muestra - Entrega todos los usuarios **
 
 
-** POST/ usuario-----> Añade un nuevo usuario
+** POST/ usuario-----> Añade un nuevo usuario **
       <br/>
       * Cod_U Se le asigna un codigo al registrarse
       <br/>
@@ -16,9 +16,9 @@
 <br/>     
        * Correo -- Un correo
 
-** DELETE/ usuario / Cod_U ----> Elimina usuario por Codigo
+** DELETE/ usuario / Cod_U ----> Elimina usuario por Codigo **
 
-** POST/ Dispositivo-----> Añade un nuevo Dispositivo
+** POST/ Dispositivo-----> Añade un nuevo Dispositivo **
       <br/>
       * Cod_Dispositivo --  Codigo del Dispositivo
       <br/>
@@ -32,16 +32,14 @@
 
 
 
-** GET/ Dispositivo / Cod_U ----> Muestra los dispositivos registrados de un usuario
+** GET/ Dispositivo / Cod_U ----> Muestra los dispositivos registrados de un usuario **
 
-** DELETE/ Dispositivo / Cod_Dispositivo ----> Elimina Dispositivo por Codigo
-
-
-** GET/ Registro de Terremotos / Cod_Dispositivos ----> Muestra el Registro de Terremotos de un Dispositivo
+** DELETE/ Dispositivo / Cod_Dispositivo ----> Elimina Dispositivo por Codigo **
 
 
+** GET/ Registro de Terremotos / Cod_Dispositivos ----> Muestra el Registro de Terremotos de un Dispositivo **
 
-** POST/ Registro de Terremoto ----> Añade un nuevo Registro
+** POST/ Registro de Terremoto ----> Añade un nuevo Registro **
 <br/>
 * Cod_Registro -- Codigo del Registro
 <br/>
@@ -53,5 +51,4 @@
 <br/>
 * Cod_Dispositivo -- Clave externa, del dispositivo que detectó un terremoto
 </p>
-
 

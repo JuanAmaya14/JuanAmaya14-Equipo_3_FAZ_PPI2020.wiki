@@ -32,7 +32,7 @@
     <tr>
       <td>Boton</td>
       <td>Logo_EW_Inicio</td>
-      <td></td>
+      <td>Formulario_Inicio_Sesion</td>
       <td>Inicio de Sesión</td>
     </tr>
 

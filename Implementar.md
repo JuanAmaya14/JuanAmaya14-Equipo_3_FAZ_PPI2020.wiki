@@ -3,32 +3,32 @@
 
 ## Inventario de Servicios
 
-**GET/ usuario -----> Muestra - Entrega todos los usuarios**
+**GET/ usuario -----> Muestra - Entrega todos los usuarios.**
 
-**POST/ usuario-----> Añade un nuevo usuario**
+**POST/ usuario-----> Añade un nuevo usuario.**
       
-       * Cod_U Se le asigna un codigo al registrarse
-       * Nombre -- Nombre del Usuario
-       * Clave  -- Contraseña   
-       * Correo -- Un correo
+   * Cod_U  -- Se le asigna un codigo al registrarse
+   * Nombre -- Nombre del Usuario
+   * Clave  -- Contraseña   
+   * Correo -- Un correo
 
-**DELETE/ usuario / Cod_U ----> Elimina usuario por Codigo**
+**DELETE/ usuario / Cod_U ----> Elimina usuario por Codigo.**
 
-**POST/ Dispositivo-----> Añade un nuevo Dispositivo**
+**POST/ Dispositivo -----> Añade un nuevo Dispositivo.**
       
-      * Cod_Dispositivo --  Codigo del Dispositivo    
-      * Estado -- ON OFF Activado Desactivado
-      * Notificacion  -- ON OFF Activado Desactivado Notificación del celular   
-      * Alarma -- ON OFF Activado Desactivado Alarma del celular 
-      * Cod_U -- FK, una clave externa 
+   * Cod_Dispositivo --  Codigo del Dispositivo    
+   * Estado -- ON OFF Activado Desactivado
+   * Notificacion  -- ON OFF Activado Desactivado Notificación del celular   
+   * Alarma -- ON OFF Activado Desactivado Alarma del celular 
+   * Cod_U -- FK, una clave externa 
 
-**GET/ Dispositivo / Cod_U ----> Muestra los dispositivos registrados de un usuario**
+**GET/ Dispositivo / Cod_U ----> Muestra los dispositivos registrados de un usuario.**
 
-**DELETE/ Dispositivo / Cod_Dispositivo ----> Elimina Dispositivo por Codigo**
+**DELETE/ Dispositivo / Cod_Dispositivo ----> Elimina Dispositivo por Codigo.**
 
-**GET/ Registro de Terremotos / Cod_Dispositivos ----> Muestra el Registro de Terremotos de un Dispositivo**
+**GET/ Registro de Terremotos / Cod_Dispositivos ----> Muestra el Registro de Terremotos de un Dispositivo.**
 
-**POST/ Registro de Terremoto ----> Añade un nuevo Registro**
+**POST/ Registro de Terremoto ----> Añade un nuevo Registro.**
 
   * Cod_Registro -- Codigo del Registro
   * Fecha -- DD/MM/AA

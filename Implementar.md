@@ -5,22 +5,20 @@
 
 **GET/ usuario -----> Muestra - Entrega todos los usuarios.**
 
-**POST/ usuario-----> Añade un nuevo usuario.**
+**POST/ usuario -----> Añade un nuevo usuario.**
       
    * Cod_U  -- Se le asigna un codigo al registrarse
    * Nombre -- Nombre del Usuario
    * Clave  -- Contraseña   
    * Correo -- Un correo
 
-**DELETE/ usuario / Cod_U ----> Elimina usuario por Codigo.**
-
 **POST/ Dispositivo -----> Añade un nuevo Dispositivo.**
       
    * Cod_Dispositivo --  Codigo del Dispositivo    
-   * Estado -- ON OFF Activado Desactivado
+   * Estado -- Activado Desactivado
    * Notificacion  -- ON OFF Activado Desactivado Notificación del celular   
    * Alarma -- ON OFF Activado Desactivado Alarma del celular 
-   * Cod_U -- FK, una clave externa 
+   * Cod_U -- FK, una clave externa, código del usuario que registró el Dispositivo
 
 **GET/ Dispositivo / Cod_U ----> Muestra los dispositivos registrados de un usuario.**
 

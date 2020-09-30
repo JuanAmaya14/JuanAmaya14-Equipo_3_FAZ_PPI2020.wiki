@@ -19,13 +19,13 @@
    * Alarma -- ON OFF Activado Desactivado Alarma del celular 
    * Cod_U -- FK, una clave externa, código del usuario que registró el Dispositivo
 
-**GET/Dispositivo / Cod_U ----> Muestra los dispositivos registrados de un usuario.**
+**GET/Dispositivo/Cod_U ----> Muestra los dispositivos registrados de un usuario.**
 
-**DELETE/Dispositivo / Cod_Dispositivo ----> Elimina Dispositivo por Codigo.**
+**DELETE/Dispositivo/Cod_Dispositivo ----> Elimina Dispositivo por Codigo.**
 
-**GET/Registro de Terremotos / Cod_Dispositivos ----> Muestra el Registro de Terremotos de un Dispositivo.**
+**GET/Registro_de_Terremotos/Cod_Dispositivos ----> Muestra el Registro de Terremotos de un Dispositivo.**
 
-**POST/Registro de Terremoto ----> Añade un nuevo Registro.**
+**POST/Registro_de_Terremoto ----> Añade un nuevo Registro.**
 
   * Cod_Registro -- Codigo del Registro
   * Fecha -- DD/MM/AA

@@ -33,4 +33,4 @@
   * Duracion -- Duración del terremto
   * Cod_Dispositivo -- Clave externa, del dispositivo que detectó un terremoto
 
-
+**DELETE/Registro_de_Terremoto/Cod_Registro ----> Elimina un registro por Codigo.**

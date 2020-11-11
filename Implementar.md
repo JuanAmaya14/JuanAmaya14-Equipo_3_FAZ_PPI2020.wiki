@@ -11,6 +11,8 @@
    * Clave  -- Contraseña   
    * Correo -- Un correo
 
+**PUT/Usuario/Cod_U ----> Actualiza un Usuario.**
+
 **POST/Dispositivo -----> Añade un nuevo Dispositivo.**
       
    * Cod_Dispositivo --  Codigo del Dispositivo    
@@ -21,7 +23,7 @@
 
 **GET/Dispositivo/Cod_U ----> Muestra los dispositivos registrados de un usuario.**
 
-**DELETE/Dispositivo/Cod_Dispositivo ----> Elimina Dispositivo por Codigo.**
+**PUT/Dispositivo/Cod_Dispositivos ----> Actualiza un dispositivo.**
 
 **GET/Registro_de_Terremotos/Cod_Dispositivos ----> Muestra el Registro de Terremotos de un Dispositivo.**
 

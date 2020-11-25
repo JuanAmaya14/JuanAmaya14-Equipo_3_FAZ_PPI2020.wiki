@@ -1,5 +1,6 @@
 ## Modelo Entidad Relación (MER)
-![EW(6)](https://user-images.githubusercontent.com/66374583/98826218-71579880-2403-11eb-8c53-f2397aa25a1d.png)
+![EW(7)](https://user-images.githubusercontent.com/66374583/100177995-17de7780-2ea1-11eb-9283-5a26565b1499.png)
+![MER](https://user-images.githubusercontent.com/66374583/100177999-190fa480-2ea1-11eb-96cc-f138e48f378f.png)
 
 ## Inventario de Servicios
 
